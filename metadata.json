@@ -1,0 +1,6 @@
+{
+  "name": "Klera",
+  "description": "A calmer workspace to capture ideas, organize your thoughts, and stay focused — all in one quiet space.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
